@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aleksander Pirnat | Engineering portfolio</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aleksandar Pirnat | Mechatronics Engineering portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:#eef2f5;--card:#fff;--ink:#14283c;--mut:#526679;--line:#b9c8d5;--hot:#c2470a}
@@ -21,9 +21,27 @@ button{font:inherit;cursor:pointer;background:var(--card);color:var(--ink);borde
 .bar{width:var(--w);background:var(--hot);color:var(--bg);padding:4px 10px;margin:6px 0;box-sizing:border-box;border-radius:4px}
 pre{overflow:auto;max-height:420px;font-size:13px;background:var(--bg);padding:12px}
 dialog{border:0;padding:8px;max-width:95vw;cursor:zoom-out}dialog img{max-height:88vh;margin:0}
+:root{color-scheme:dark;--bg:#14283c;--card:#1b344d;--ink:#eef4f9;--mut:#b3c6d8;--line:#43607a;--hot:#ff9a57}
+body{background-color:#14283c;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:24px 24px}
+header{background:none;padding:0}
+:root{--bg:#111820;--card:#19222c;--ink:#e8edf2;--mut:#a3b1bf;--line:#2d3a47;--hot:#6cb2eb}
+body{background:linear-gradient(180deg,#1a2633,#111820 600px) #111820}
+header .cards b{color:var(--hot)}header .cards div{border-color:var(--line)}
+:root{--g:linear-gradient(90deg,#38bdf8,#818cf8,#c084fc)}
+body{background:radial-gradient(circle at 10% 0,#1d4e6e,transparent 550px),radial-gradient(circle at 100% 35%,#33285f,transparent 650px),radial-gradient(circle at 0 85%,#134e4a,transparent 600px),#111820}
+h1,h2{color:var(--ink)}
+.about,details.p{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.about{padding:4px 22px 20px;margin:24px 0}
+details.p{border-left:6px solid var(--hot)}
+.chips span{display:inline-block;border-radius:20px;padding:2px 14px;margin:4px;background:var(--line)}
+button[aria-pressed=true],.bar{background:var(--hot);color:#0b1220;border-color:transparent}
 </style></head><body><main><header>
-<h1>Aleksander Pirnat</h1>
-<p>Engineering projects from the University of Guelph: what we built, what broke and what we learned. Open a project to read it, and tap any picture to enlarge it.</p><div class="cards"><div><b>4</b>Projects</div><div><b>Python</b>Vision and math</div><div><b>Arduino</b>Motors and servo</div><div><b>Prototyping</b>Build, test, fix</div></div><nav><button data-f="all" aria-pressed="true">All projects</button><button data-f="code" aria-pressed="false">Software</button><button data-f="build" aria-pressed="false">Hardware</button></nav></header>
+<h1>Aleksandar Pirnat</h1>
+<p>Mechatronics Engineering projects from the University of Guelph: what I built, what broke and what I learned. Open a project to read it, and tap any picture to enlarge it.</p><div class="cards"><div><b>4</b>Projects</div><div><b>Python</b>Vision and math</div><div><b>Arduino</b>Motors and servo</div><div><b>Prototyping</b>Build, test, fix</div></div><nav><button data-f="all" aria-pressed="true">All projects</button><button data-f="code" aria-pressed="false">Software</button><button data-f="build" aria-pressed="false">Hardware</button></nav><p><a href="https://www.linkedin.com/in/aleksandar-pirnat-317a94263" target="_blank" rel="noopener">Connect with me on LinkedIn</a></p></header><section class="about"><h2>About me</h2>
+<p>I’m Aleksandar, a Mechatronics Engineering student at the University of Guelph who likes working where <strong>mechanical design, electronics and software</strong> meet. I enjoy taking an idea from a rough concept to a working <strong>prototype</strong>, then testing it until I understand why it fails.</p>
+<p>On the <strong>electromechanical</strong> side, I handled the Arduino and wiring for a motorized wheelchair, bringing together DC motor control, servo actuation and <strong>system integration</strong>. In software, my air keyboard uses <strong>computer vision</strong> and real-time hand tracking as a touch-free <strong>human-machine interface</strong>. On our deblurring study, I ran experiments and turned the results into figures and conclusions through <strong>data analysis</strong>.</p>
+<p>My projects have taught me to value <strong>iterative design</strong>, <strong>troubleshooting</strong>, <strong>cross-functional teamwork</strong> and clear <strong>technical documentation</strong>. I’m looking for opportunities to apply these skills to real engineering problems in mechanical, electrical and mechatronic systems.</p>
+<div class="chips"><span>Python</span><span>Arduino</span><span>OpenCV</span><span>Motor control</span><span>Circuit wiring</span><span>Computer vision</span><span>Rapid prototyping</span><span>Design testing</span><span>Root-cause troubleshooting</span><span>Technical reporting</span></div></section>
 
 <details class="p" data-t="code"><summary><b>Air keyboard and cursor</b><span>Type and move the mouse by pinching in front of a webcam</span></summary>
 <p>Built in Python with OpenCV, MediaPipe hand tracking and PyAutoGUI. It began as four boxes on screen and ended as a mouse cursor with a keyboard you can toggle.</p>
